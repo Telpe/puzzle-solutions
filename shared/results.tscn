@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dvp53gydp048j"]
+
+[node name="Results" type="Control" unique_id=1750913512]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -535.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1506735384]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=213154256]
+layout_mode = 2
+text = "Results:"
+horizontal_alignment = 1
+
+[node name="HBoxCalculated" type="HBoxContainer" parent="VBoxContainer" unique_id=1536850947]
+layout_mode = 2
+
+[node name="CalculatedLabel" type="Label" parent="VBoxContainer/HBoxCalculated" unique_id=814812737]
+layout_mode = 2
+text = "Calculated: "
+
+[node name="Calculated" type="Label" parent="VBoxContainer/HBoxCalculated" unique_id=590261798]
+layout_mode = 2
+
+[node name="HBoxValidation" type="HBoxContainer" parent="VBoxContainer" unique_id=2128973117]
+layout_mode = 2
+
+[node name="ValidationLabel" type="Label" parent="VBoxContainer/HBoxValidation" unique_id=2022397634]
+layout_mode = 2
+text = "Validation: "
+
+[node name="Validation" type="Label" parent="VBoxContainer/HBoxValidation" unique_id=1868483842]
+layout_mode = 2
+
+[node name="HBoxDeltatime" type="HBoxContainer" parent="VBoxContainer" unique_id=934085385]
+layout_mode = 2
+
+[node name="DeltatimeLabel" type="Label" parent="VBoxContainer/HBoxDeltatime" unique_id=1802949427]
+layout_mode = 2
+text = "Deltatime: "
+
+[node name="Deltatime" type="Label" parent="VBoxContainer/HBoxDeltatime" unique_id=590557241]
+layout_mode = 2

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bs78gpgxcjshp"]
+
+[ext_resource type="Script" uid="uid://b04bu6kdx85yl" path="res://shared/data_selector.gd" id="1_38la4"]
+
+[node name="DataSelector" type="Control" unique_id=1719012739]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -859.0
+offset_bottom = -548.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_38la4")
+
+[node name="Label" type="Label" parent="." unique_id=880199817]
+layout_mode = 0
+offset_left = 12.0
+offset_right = 123.0
+offset_bottom = 23.0
+scale = Vector2(1.35, 1.35)
+text = "Select Datafile"
+
+[node name="OptionDatafile" type="OptionButton" parent="." unique_id=822082386]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_top = 32.0
+offset_right = 40.0
+offset_bottom = 52.00006
+
+[node name="SubmitButton" type="Button" parent="." unique_id=856714707]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 2.0
+offset_right = 218.0
+offset_bottom = 33.0
+text = "Run"

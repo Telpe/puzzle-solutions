@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ccqlokp4qevqp"]
+
+[ext_resource type="PackedScene" uid="uid://dkgmlrl58j6gw" path="res://shared/puzzle.tscn" id="1_om7d3"]
+
+[node name="Y25D1A" unique_id=1805137254 instance=ExtResource("1_om7d3")]

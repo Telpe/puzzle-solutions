@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bmjoc3cpg2wmv"]
+
+[ext_resource type="Script" uid="uid://bdsi01xsumugf" path="res://shared/task_selector.gd" id="1_m4yto"]
+
+[node name="TaskSelector" type="Control" unique_id=1833489443]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -802.0
+offset_bottom = -563.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m4yto")
+
+[node name="Label" type="Label" parent="." unique_id=1723321436]
+layout_mode = 0
+offset_left = 12.0
+offset_right = 117.92593
+offset_bottom = 23.0
+scale = Vector2(1.35, 1.35)
+text = "Select Puzzle"
+
+[node name="Selectors" type="HBoxContainer" parent="." unique_id=102781393]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 42.0
+offset_right = 329.0
+offset_bottom = 82.0
+
+[node name="LabelYear" type="Label" parent="Selectors" unique_id=816984617]
+layout_mode = 2
+text = "Year"
+
+[node name="OptionYear" type="OptionButton" parent="Selectors" unique_id=179670555]
+layout_mode = 2
+
+[node name="LabelDay" type="Label" parent="Selectors" unique_id=824266856]
+layout_mode = 2
+text = "Day"
+
+[node name="OptionDay" type="OptionButton" parent="Selectors" unique_id=1065717612]
+layout_mode = 2
+
+[node name="LabelPart" type="Label" parent="Selectors" unique_id=149379734]
+layout_mode = 2
+text = "Part"
+
+[node name="OptionPart" type="OptionButton" parent="Selectors" unique_id=1915010487]
+layout_mode = 2
+
+[node name="Submit" type="Button" parent="." unique_id=499870487]
+layout_mode = 0
+offset_left = 187.0
+offset_top = 3.0
+offset_right = 286.0
+offset_bottom = 34.0
+text = "Load Puzzle"
+
+[connection signal="item_selected" from="Selectors/OptionYear" to="." method="yearChanged"]
+[connection signal="item_selected" from="Selectors/OptionDay" to="." method="dayChanged"]
+[connection signal="item_selected" from="Selectors/OptionPart" to="." method="partChanged"]

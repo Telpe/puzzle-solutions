@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://4tv60mjrvt1y"]
+
+[ext_resource type="Script" uid="uid://drcdtyw7ynxyw" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bmjoc3cpg2wmv" path="res://shared/TaskSelector.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bs78gpgxcjshp" path="res://shared/data_selector.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dvp53gydp048j" path="res://shared/results.tscn" id="4_1bvp3"]
+
+[node name="Main" type="Node3D" unique_id=1401697445]
+script = ExtResource("1_0xm2m")
+
+[node name="TaskSelector" parent="." unique_id=1833489443 instance=ExtResource("1_ig7tw")]
+offset_left = 13.0
+offset_top = 13.0
+offset_right = -789.0
+offset_bottom = -550.0
+
+[node name="DataSelector" parent="." unique_id=1719012739 instance=ExtResource("3_h2yge")]
+offset_left = 20.0
+offset_top = 120.0
+offset_right = -839.0
+offset_bottom = -428.0
+
+[node name="Results" parent="." unique_id=1750913512 instance=ExtResource("4_1bvp3")]
+offset_left = 17.0
+offset_top = 204.0
+offset_right = 17.0
+offset_bottom = 204.0

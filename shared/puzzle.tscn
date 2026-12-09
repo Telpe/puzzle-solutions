@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dkgmlrl58j6gw"]
+
+[ext_resource type="Script" uid="uid://c74l6vbb08l1c" path="res://shared/puzzle.gd" id="1_osshq"]
+
+[node name="Puzzle" type="Node3D" unique_id=1805137254]
+script = ExtResource("1_osshq")

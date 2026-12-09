@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c6jnm2qvgodpe"]
+
+[ext_resource type="PackedScene" uid="uid://dkgmlrl58j6gw" path="res://shared/puzzle.tscn" id="1_i5qh2"]
+[ext_resource type="Script" uid="uid://bcrs0og5drmhu" path="res://example1000/day01/y_26d_1a.gd" id="2_juys4"]
+
+[node name="y26d1a" unique_id=1805137254 instance=ExtResource("1_i5qh2")]
+script = ExtResource("2_juys4")
