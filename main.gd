@@ -25,6 +25,8 @@ func on_change_scene_request():
 		if activeScene is Puzzle:
 			resultReadyEvent = activeScene.result_ready.connect(on_result_ready)
 		$DataSelector.DatafolderPath = $TaskSelector.SelectedDay
+	if ! activeScene is Puzzle:
+		print("!Warning: Loaded scene is not a Puzzle")
 	
 func load_scene(path) -> Node:
 	var result : Node = null
