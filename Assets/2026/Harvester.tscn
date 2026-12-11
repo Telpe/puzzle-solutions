@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bqmdt22g40ccq"]
+
+[ext_resource type="Texture2D" uid="uid://ho1f3isifi5g" path="res://Assets/2026/y2026d10_spritesheet.png" id="1_0mkdh"]
+[ext_resource type="Script" uid="uid://doab7mja157ry" path="res://Assets/2026/harvester.gd" id="1_74l7e"]
+
+[node name="Harvester" type="Node2D" unique_id=1538521716]
+script = ExtResource("1_74l7e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1280204058]
+texture = ExtResource("1_0mkdh")
+region_enabled = true
+region_rect = Rect2(64, 0, 32, 32)
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=253408467]
+target_position = Vector2(0, -32)

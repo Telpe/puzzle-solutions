@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bnx6f8gnmlbuv"]
+
+[ext_resource type="Texture2D" uid="uid://ho1f3isifi5g" path="res://Assets/2026/y2026d10_spritesheet.png" id="1_yrs8e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ncxsj"]
+size = Vector2(32, 32)
+
+[node name="Shelter" type="Node2D" unique_id=119116950]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=991708664]
+texture = ExtResource("1_yrs8e")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2086647472]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1136446646]
+shape = SubResource("RectangleShape2D_ncxsj")

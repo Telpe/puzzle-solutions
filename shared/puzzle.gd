@@ -47,8 +47,7 @@ func on_new_inputdata_path():
 		var tempStr : String = ""
 		while ! file.eof_reached():
 			tempStr = file.get_line()
-			if !tempStr.is_empty():
-				inputdata.append(tempStr)
+			inputdata.append(tempStr)
 		file.close()
 		if !inputdata.is_empty() && inputdata[-1].is_empty():
 			inputdata.remove_at(-1)

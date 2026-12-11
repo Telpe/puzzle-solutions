@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://doloi5iqws0cm"]
+
+[ext_resource type="Script" uid="uid://b4sw4v018304c" path="res://aoc2026/day10/d_10_a.gd" id="1_1kbhx"]
+
+[node name="D10A" type="Node3D" unique_id=1381535705]
+script = ExtResource("1_1kbhx")
+
+[node name="Maps" type="Node2D" parent="." unique_id=1505013689]
+position = Vector2(397, 12)
+
+[node name="Camera2D" type="Camera2D" parent="Maps" unique_id=1942944355]
+position = Vector2(392, 468)
