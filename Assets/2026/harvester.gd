@@ -1,6 +1,7 @@
 extends Node2D
+const Route = preload("res://Assets/2026/Route.gd")
 
-#var routes : Array[Route] = []
+@export var Routes : Array[Route] = []
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
