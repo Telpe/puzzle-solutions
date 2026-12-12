@@ -44,10 +44,8 @@ func on_new_inputdata_path():
 	Result = ""
 	var file = FileAccess.open(InputdataPath, FileAccess.READ)
 	if file != null:
-		var tempStr : String = ""
 		while ! file.eof_reached():
-			tempStr = file.get_line()
-			inputdata.append(tempStr)
+			inputdata.append(file.get_line())
 		file.close()
 		if !inputdata.is_empty() && inputdata[-1].is_empty():
 			inputdata.remove_at(-1)

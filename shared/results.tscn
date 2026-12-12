@@ -48,3 +48,7 @@ text = "Deltatime: "
 
 [node name="Deltatime" type="Label" parent="VBoxContainer/HBoxDeltatime" unique_id=590557241]
 layout_mode = 2
+
+[node name="UnitLabel" type="Label" parent="VBoxContainer/HBoxDeltatime" unique_id=1831256449]
+layout_mode = 2
+text = "micro seconds"
