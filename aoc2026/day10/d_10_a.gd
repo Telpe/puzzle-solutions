@@ -1,8 +1,11 @@
 extends Puzzle
 
 var stepSize : int = 32
+var offset : Vector2 = Vector2.ZERO
 
 func _run() -> String:
+	offset.x = offset.x + ((stepSize - 1) * 0.5)
+	offset.y = offset.y + ((stepSize - 1) * 0.5)
 	load_maps()
 	return ""
 
@@ -34,11 +37,11 @@ func load_maps() -> void:
 						lastObject = harvester.instantiate()
 						map.add_child(lastObject)
 				if lastObject:
-					lastObject.position.x = xPos * stepSize
-					lastObject.position.y = yPos * stepSize
+					lastObject.position.x = xPos * stepSize + offset.x
+					lastObject.position.y = yPos * stepSize + offset.y
 				xPos += 1
 		else:
-			if yPos < linesCount:
+			if yPos < linesCount - 1:
 				$Maps.add_child(map)
 				map = Node2D.new()
 				mapCount += 1

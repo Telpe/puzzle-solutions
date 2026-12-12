@@ -4,14 +4,12 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ncxsj"]
 
-[node name="Crystal" type="Node2D" unique_id=697905625]
+[node name="Crystal" type="StaticBody2D" unique_id=1567435900]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=942450057]
+shape = SubResource("RectangleShape2D_ncxsj")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=344243462]
 texture = ExtResource("1_ttu1q")
 region_enabled = true
 region_rect = Rect2(32, 0, 32, 32)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=372377902]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=942450057]
-shape = SubResource("RectangleShape2D_ncxsj")

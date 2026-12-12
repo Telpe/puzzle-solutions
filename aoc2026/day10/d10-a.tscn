@@ -6,7 +6,7 @@
 script = ExtResource("1_1kbhx")
 
 [node name="Maps" type="Node2D" parent="." unique_id=1505013689]
-position = Vector2(397, 12)
+position = Vector2(398, 11)
 
 [node name="Camera2D" type="Camera2D" parent="Maps" unique_id=1942944355]
-position = Vector2(392, 468)
+position = Vector2(392, 464)
