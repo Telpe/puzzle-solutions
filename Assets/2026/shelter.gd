@@ -1,0 +1,1 @@
+class_name Y26D10Shelter extends StaticBody2D

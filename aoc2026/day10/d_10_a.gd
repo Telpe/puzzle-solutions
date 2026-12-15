@@ -20,6 +20,7 @@ func load_maps() -> void:
 	var mapCount : int = 1
 	var map : Node = Node2D.new()
 	var lastObject : Node2D = null
+	var harvestersAmount:int = 0
 	for line in inputdata:
 		if ! line.is_empty():
 			xPos = 0
@@ -34,7 +35,11 @@ func load_maps() -> void:
 						lastObject = shelter.instantiate()
 						map.add_child(lastObject)
 					"@":
+						harvestersAmount += 1
 						lastObject = harvester.instantiate()
+						lastObject.MoveSpeed = stepSize
+						lastObject.ID = "H" + str(harvestersAmount)
+						lastObject.name = "Harvester" + str(harvestersAmount)
 						map.add_child(lastObject)
 				if lastObject:
 					lastObject.position.x = xPos * stepSize + offset.x
